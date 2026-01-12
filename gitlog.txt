@@ -1,0 +1,23 @@
+commit 12de694cb632bd9ad26bf2fd0b2a5979ddad34c4
+Author: Jan-Willem Verhoef <vrhjan001@cs.uct.ac.za>
+Date:   Mon May 5 09:42:23 2025 +0200
+
+    Added a README
+
+commit 556f5d354ed93c93089455ff1cd23e2e741a8025
+Author: Jan-Willem Verhoef <vrhjan001@cs.uct.ac.za>
+Date:   Mon May 5 09:24:22 2025 +0200
+
+    Jpegs are working, and the best model state is being used instead of the last one.
+
+commit 2fabf95d1c086875cdadb78b0ae0bdd1e48d1454
+Author: Jan-Willem Verhoef <vrhjan001@cs.uct.ac.za>
+Date:   Sun May 4 22:41:39 2025 +0200
+
+    Must now test jpeg reading...
+
+commit f80378fb2855045ede18e1dfe2679364ba1ece05
+Author: Jan-Willem Verhoef <vrhjan001@cs.uct.ac.za>
+Date:   Sun May 4 22:37:31 2025 +0200
+
+    Have a model, now do jpeg work.
